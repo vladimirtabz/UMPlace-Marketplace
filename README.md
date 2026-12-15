@@ -4,9 +4,7 @@ An exclusive marketplace Flutter application for University of Mindanao students
 
 ## Credits
 
-- **Original Repository & Owner:** [Rolando-web/UMPlace](https://github.com/Rolando-web/UMPlace) (`Rolando-Web`)
 - **Contributors:** `vladimirtabz`
-- **Current Maintainer:** [HanazonoArchive](https://github.com/HanazonoArchive/UMPlace)
 
 ## Getting Started
 
